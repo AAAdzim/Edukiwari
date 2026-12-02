@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MainMenuObject_id
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: id
+  m_SharedData: {fileID: 11400000, guid: 6b19db586bf70dd47af67e928916799c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 643883683840
+    m_Localized: MULAI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 862264315904
+    m_Localized: Simulasi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 914508566528
+    m_Localized: Tes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7666696278016
+    m_Localized: Mulai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7868702347264
+    m_Localized: Menjalani full course table manner dengan panduan interaktif di
+      setiap langkah. Do's dan Don'ts tidak dapat terpicu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7871827103744
+    m_Localized: 'Catatan: Terkunci setelah Anda memilih Mode Tes.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8036210266112
+    m_Localized: Full course tanpa panduan. Do's dan Don'ts akan terpicu dan memengaruhi
+      nilai. Nilai menentukan Hasil Akhir Anda.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8039846727680
+    m_Localized: 'Catatan: Setelah selesai sekali, mode ini akan terkunci.'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

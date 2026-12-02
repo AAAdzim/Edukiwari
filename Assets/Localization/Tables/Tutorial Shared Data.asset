@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Tutorial Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: Tutorial
+  m_TableCollectionNameGuidString: 8b4c47a038d4d7249a6e7ff1ca4f24a4
+  m_Entries:
+  - m_Id: 7771344896
+    m_Key: skipTutorial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130436411248640
+    m_Key: language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130976423694336
+    m_Key: menuTutorial0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131391894671360
+    m_Key: menuTutorial1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131465580204032
+    m_Key: menuTutorial2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133708714954752
+    m_Key: menuLanjut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134301453996032
+    m_Key: menuInteraction0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134305585385472
+    m_Key: menuInteraction1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134608061812736
+    m_Key: menuInteraction2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137818767970304
+    m_Key: grabTutorial0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137820730904576
+    m_Key: grabTutorial1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137822446374912
+    m_Key: grabTutorial2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 138008207904768
+    m_Key: grabInteraction0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 237698047889408
+    m_Key: activateTutorial0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 237705379532800
+    m_Key: activateTutorial1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 237707296329728
+    m_Key: activateTutorial2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 238851397603328
+    m_Key: activateTutorial3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 239961432739840
+    m_Key: activateInteraction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 242086539776000
+    m_Key: pokeTutorial0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 242088548847616
+    m_Key: pokeTutorial1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 242095096156160
+    m_Key: pokeTutorial2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 244394619129856
+    m_Key: pokeInteraction0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 244396607229952
+    m_Key: pokeInteraction1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 244398549192704
+    m_Key: pokeInteraction2
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5131009941642936345
+  references:
+    version: 2
+    RefIds:
+    - rid: 5131009941642936345
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1758094732510

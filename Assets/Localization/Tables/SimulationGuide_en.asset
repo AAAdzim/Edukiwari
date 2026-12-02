@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: SimulationGuide_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 3aea9c789515c634690d6c2f393d0906, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 273295953920
+    m_Localized: "Tear the bread by hand. \nUse a knife to take a small amount of
+      butter, then gently spread it onto the piece of bread you have taken."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 337460416512
+    m_Localized: 'Enjoy the salad one piece at a time.
+
+      Spear a piece of salad
+      with your fork.
+
+      Use your knife to guide the piece onto your fork.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 350982852608
+    m_Localized: 'Use the spoon to eat the soup.
+
+      Scoop the soup away from
+      your body, not toward it.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 370142433280
+    m_Localized: 'Use a fork and knife to enjoy your meal.
+
+      Pierce the food
+      with your fork, then cut it with your knife.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 371375558656
+    m_Localized: 'Enjoy the dessert one piece at a time.
+
+      Use a fork to eat
+      the cake.'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

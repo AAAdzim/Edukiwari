@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: SeatMateInteraction Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: SeatMateInteraction
+  m_TableCollectionNameGuidString: 93489d50960ff114b9f14a1c27703cb8
+  m_Entries:
+  - m_Id: 59269009408
+    m_Key: chatString0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 583175327744
+    m_Key: chatString1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5384567083008
+    m_Key: chatString2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5409934233600
+    m_Key: chatString3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5411876196352
+    m_Key: chatString4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5413012852736
+    m_Key: chatString5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5421233688576
+    m_Key: chatString6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5424689795072
+    m_Key: chatString7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5427072159744
+    m_Key: chatString8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5429462913024
+    m_Key: chatString9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19442649354240
+    m_Key: interactButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 168900083142656
+    m_Key: seatmateDoString0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 168902209654784
+    m_Key: seatmateDoString1
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5131009943496294430
+  references:
+    version: 2
+    RefIds:
+    - rid: 5131009943496294430
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1758113887849

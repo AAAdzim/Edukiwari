@@ -1,0 +1,4 @@
+repository "Edukiwari_1@AAAGYM@cloud"
+  path "/"
+    br "/main"
+    co "/main"

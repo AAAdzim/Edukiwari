@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Tutorial_id
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: id
+  m_SharedData: {fileID: 11400000, guid: 8b4c47a038d4d7249a6e7ff1ca4f24a4, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7771344896
+    m_Localized: LEWATI PANDUAN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130436411248640
+    m_Localized: 'Bahasa:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130976423694336
+    m_Localized: Interaksi Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131391894671360
+    m_Localized: Klik Jari Telunjuk untuk Akses Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131465580204032
+    m_Localized: '  Panel Menu dapat diakses dengan cara mengarahkan garis dari telunjuk
+      tangan ke arah menu, lalu tekan Trigger (Jari Telunjuk).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133708714954752
+    m_Localized: Lanjut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134301453996032
+    m_Localized: Tekan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134305585385472
+    m_Localized: Geser
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134608061812736
+    m_Localized: Alihkan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 138008207904768
+    m_Localized: Masukkan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137818767970304
+    m_Localized: Memegang Benda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137820730904576
+    m_Localized: Klik Jari Tengah untuk Memegang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137822446374912
+    m_Localized: "  Benda dapat dipegang dengan cara memegang langsung lalu tekan
+      Select (Jari Tengah). \n  Benda juga dapat dipegang dari jarak jauh dengan
+      mengarahkan garis ke benda, lalu tekan Select."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 237698047889408
+    m_Localized: Aktivasi Benda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 237705379532800
+    m_Localized: Pegang lalu klik Trigger(Telunjuk)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 237707296329728
+    m_Localized: '  Benda dapat diaktivasi dengan cara memegang dahulu benda dengan
+      menekan Select (Jari Tengah). Setelah itu, klik Trigger (Jari Telunjuk) untuk
+      aktivasi.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 238851397603328
+    m_Localized: Apabila Trigger dilepas, maka benda tidak teraktivasi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 239961432739840
+    m_Localized: Tekan "Lanjut" di Menu tanpa melepas aktivasi benda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 242086539776000
+    m_Localized: Sentuh Benda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 242088548847616
+    m_Localized: Sentuh dengan Ujung Jari Telunjuk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 242095096156160
+    m_Localized: '  Benda dapat disentuh dengan cara menyentuh benda dengan jari
+      telunjuk dari arah tertentu. Biasanya benda dapat disentuh dari arah atas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 244394619129856
+    m_Localized: Atas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 244396607229952
+    m_Localized: Depan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 244398549192704
+    m_Localized: Kiri
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

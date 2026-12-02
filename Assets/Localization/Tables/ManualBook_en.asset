@@ -1,0 +1,426 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ManualBook_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: be88a99fb5145344db86b422b511d8fd, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10493448192
+    m_Localized: Controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67762475008
+    m_Localized: Gameplay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 100452880384
+    m_Localized: Manner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1311998562304
+    m_Localized: Interactions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1467322028032
+    m_Localized: "  1. A,B,X,Y Button\n  2. Analog\n  3. Trigger Button\n  4. Select
+      Button\n  5. Activate Action\n  6. Poke\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1536314134528
+    m_Localized: Used for quick view rotation (Snap Turn).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3121035431936
+    m_Localized: 'Trigger Button:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3153486761984
+    m_Localized: This button is located on the index finger. It is used to access
+      the User Interface (UI).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3184721743872
+    m_Localized: 'Select Button:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6324368003072
+    m_Localized: 'Activate Action:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6310740709376
+    m_Localized: This button is on the middle finger. It is used to grab and lift
+      objects.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6335612932096
+    m_Localized: This is action accessed by pressing the trigger (index finger) and
+      select (middle finger). It is used to access special interactions of the held
+      object.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8326141530112
+    m_Localized: 'Poke:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8327122997248
+    m_Localized: Used to poke objects with the index finger. For example, a bell
+      can be touched for interaction.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004278366208
+    m_Localized: How to Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9784400367616
+    m_Localized: 'In this game,
+
+      you will learn and practice proper table manners
+      in a formal dining setting from using utensils to behaving politely at the
+      table.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10006627176448
+    m_Localized: 'Players will be served food according to the meal sequence. Once
+      a dish has been finished, use the napkin on your lap to proceed to the next
+      course.
+
+      Some player actions will give positive and negative points.
+      Earn as many points as possible by performing all positive actions.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12405135724544
+    m_Localized: "  1.  Simulation Mode\n  2. Test Mode"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12394155036672
+    m_Localized: Game Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12329663418368
+    m_Localized: Scoring System
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12377814028288
+    m_Localized: 'Some actions will affect the player''s final score.
+
+      Actions
+      that follow proper etiquette (Do''s) will add points, while etiquette violations
+      (Don''ts) will subtract points. The accumulated points will determine the Final
+      Result.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13525140721664
+    m_Localized: Simulation Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13675875618816
+    m_Localized: Test Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13630673604608
+    m_Localized: This mode provides interactive guidance at each step to help players
+      learn proper table manners in a full-course setting.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13726773497856
+    m_Localized: "Players go through the full course without guidance. Their interactions
+      will be evaluated based on triggered Do\u2019s and Don\u2019ts during gameplay.
+      The final result will be determined by the accumulated score throughout the
+      dining session."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15304477724672
+    m_Localized: Game Flow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17106187145216
+    m_Localized: Definition
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17255374344192
+    m_Localized: History
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17243198279680
+    m_Localized: Table Manners are the etiquette of dining at the table, using the
+      correct utensils and following the order of the served menu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17275200819200
+    m_Localized: 'It is believed to have originated in the French court, especially
+      during the reign of King Louis XIV, who was known for frequently hosting banquets.
+
+      Over
+      time, table manner rules have evolved.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18162451304448
+    m_Localized: Cocktail Party
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18074475778048
+    m_Localized: Dining Etiquette
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18145099468800
+    m_Localized: " -Arrive on time.\n -Dress according to the dress code.\n -Sit
+      according to the assigned seating.\n -Try to communicate with other guests
+      at the table.\n -Follow the event proceedings until finished.\n\nSay thank
+      you."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18174937747456
+    m_Localized: A cocktail party is a gathering held before dinner, usually lasting
+      no more than one hour. It serves to welcome VIP guests and to socialize with
+      other attendees.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19296318476288
+    m_Localized: Cocktail Party Etiquette
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19381555122176
+    m_Localized: "  1. Take the food and drinks provided.\n  2. Socialize with other
+      guests.\n  3. Keep a proper tone while speaking.\n  4. Follow the scheduled
+      event program."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19405072584704
+    m_Localized: Eating Etiquette
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19421677834240
+    m_Localized: "  1. Eat in small portions.\n  2. Do not talk while eating.\n 
+      3. If you need something out of reach, ask the waiters to get it for you.\n 
+      4. Do not engage in conversation with tablemates while eating.\n  5. Keep your
+      elbows off the table."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21290106048512
+    m_Localized: Eating Etiquette
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21396511346688
+    m_Localized: Banquet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21389938872320
+    m_Localized: "  6. If the left hand is not in use, do not lean on the chair.\n 
+      7. If necessary, use a knife to remove food from the fork.\n  8. Use the provided
+      napkin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21398025490432
+    m_Localized: "  1. Do not lean your body while eating.\n  2. Do not clean your
+      teeth in front of guests.\n  3. Cover your mouth with a napkin when coughing
+      or sneezing.\n  4. Avoid placing your hands on the table.\n  5. Do not stare
+      at people who are eating."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23187630149632
+    m_Localized: Banquet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23273365917696
+    m_Localized: Conversation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23245683511296
+    m_Localized: '  6. Jangan memainkan peralatan makan selama menunggu makanan.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23271889522688
+    m_Localized: "  7. Apabila ingin memperbaiki makeup, sebaiknya ke Restroom.\n 
+      8. Bila menerima cindera mata, tidak diperkenankan menanyakan harga dan asalnya."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23280139718656
+    m_Localized: "  1. Jangan memegang peralatan makan sewaktu bicara.\n  2. Jangan
+      berbicara saat mulut penuh makanan.\n  3. Jangan mengajak bicara sewaktu lawan
+      bicara sedang makan.\n  4. Jangan memotong orang lain yang sedang berbicara."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24622124060672
+    m_Localized: Conversation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24715506044928
+    m_Localized: "  5. Jangan berbicara yang menyakiti perasaan orang lain.\n  6.
+      Jangan membicarakan kesukaran kita.\n  7. Jangan memuji-muji kebaikan keluarga
+      kita ke orang lain.\n  8. Jangan membicarakan sesuatu yang ingin dilupakan
+      lawan bicara kita."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24728458055680
+    m_Localized: Seating Position
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24824692166656
+    m_Localized: "  1. Sit upright facing forward, not too slouched.\n  2. Adjust
+      your seat distance for comfort.\n  3. Keep your legs straight; do not cross
+      or overlap them.\n  4. Do not place your elbows on the table."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26758220173312
+    m_Localized: Seating Position
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27094783709184
+    m_Localized: Sit upright facing your conversation partner, do not look down,
+      and place your hands on your lap or on the table, but keep your elbows off
+      the table.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27099581992960
+    m_Localized: How to Use Utensils
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27101427486720
+    m_Localized: '- If the setup is incomplete, ask the waiters.
+
+      - Do not
+      use other utensils even if the seat is empty.
+
+      - Place the utensils on
+      the plate after finishing your meal.
+
+      - When the meal is finished, fold
+      your napkin and place it to the left or in front of you.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28270694584320
+    m_Localized: How to Use Napkin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28340022235136
+    m_Localized: How to Use Water Goblet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28312939614208
+    m_Localized: "  1. Place the napkin on your lap to protect your clothing from
+      spills.\n  2. Clean your mouth using the corner of the napkin.\n  3. Ensure
+      your palm does not touch your mouth directly."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28349887238144
+    m_Localized: "  1. Hold the goblet with your index and middle fingers.\n  2.
+      Drink slowly and quietly, without making noise."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29462921302016
+    m_Localized: 'How to Eat Bread:
+
+      1. Bread can be torn by hand or sliced
+      with a bread & butter knife.
+
+      2. If butter is provided in portion cups,
+      carefully remove the lid.
+
+      3. Spread butter onto the sliced bread using
+      the bread & butter knife as desired.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29530533482496
+    m_Localized: After finishing your meal, place the utensils on the plate.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30319486259200
+    m_Localized: Serves as an appetizer to stimulate the appetite.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30358908522496
+    m_Localized: 'How to Eat Salad:
+
+      1. Use the utensils for salad: salad fork
+      and salad knife.
+
+      2. Cut into smaller pieces so they can be picked up
+      with the salad fork.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30377573175296
+    m_Localized: "After finishing, position the salad fork and knife at the 5 o\u2019clock
+      position."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31278295764992
+    m_Localized: 'How to Eat Soup:
+
+      1. Use the soup spoon to scoop the soup
+      from the back to the front.
+
+      2. Do not blow on the soup if it is too
+      hot.
+
+      3. Avoid making noise while eating.
+
+      4. Tilt the bowl forward
+      when taking the last bits of soup.
+
+      5. When finished, place the soup
+      spoon on the saucer behind the bowl.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32096780636160
+    m_Localized: 'How to Eat the Main Course:
+
+      1. Do not cut the main course
+      all at once.
+
+      2. Cut the meat into smaller pieces.
+
+      3. If you want
+      to add condiments, do not pour them directly onto the main course.
+
+      4.
+      Cut the meat starting from the left side first.
+
+      After finishing, place
+      the fork and knife on the right side of the plate.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33038309609472
+    m_Localized: Serves as the dessert course of a meal, usually something sweet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33091933786112
+    m_Localized: 'Use of Utensils:
+
+      1. Use a dessert spoon for pudding or ice
+      cream.
+
+      2. Use a dessert fork and dessert knife for fruit.
+
+      3.
+      Use a dessert fork for cake.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33104143405056
+    m_Localized: Place the utensils on the plate after finishing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33988332048384
+    m_Localized: Etiquette for Leaving the Dining Table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34038865022976
+    m_Localized: "  1. After the meal, wait a moment while VIP guests leave the venue.\n 
+      2. If possible, meet the host and thank them for the invitation."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

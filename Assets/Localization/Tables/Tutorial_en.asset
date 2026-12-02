@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Tutorial_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 8b4c47a038d4d7249a6e7ff1ca4f24a4, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7771344896
+    m_Localized: SKIP TUTORIAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130436411248640
+    m_Localized: 'Language:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 130976423694336
+    m_Localized: Menu Interaction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131391894671360
+    m_Localized: Use the Index Finger to Access the Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 131465580204032
+    m_Localized: '  Menu Panel can be accessed by pointing the line from your index
+      finger towards the menu, then pressing the Trigger (Index Finger).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 133708714954752
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134305585385472
+    m_Localized: Slide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134301453996032
+    m_Localized: Press
+    m_Metadata:
+      m_Items: []
+  - m_Id: 134608061812736
+    m_Localized: Toggle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 138008207904768
+    m_Localized: Put In
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137818767970304
+    m_Localized: Grab Object
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137820730904576
+    m_Localized: Use the Middle Finger to Grab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 137822446374912
+    m_Localized: "  Objects can be held by grabbing them directly and pressing Select
+      (Middle Finger).\n  Objects can also be held from a distance by pointing the
+      line at the object and pressing Select."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 237698047889408
+    m_Localized: Activate Object
+    m_Metadata:
+      m_Items: []
+  - m_Id: 237705379532800
+    m_Localized: Hold then Click Trigger( Index Finger)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 237707296329728
+    m_Localized: '  Object can be activated by first holding it with Select (Middle
+      Finger). Then, press the Trigger (Index Finger) to activate.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 238851397603328
+    m_Localized: Releasing the Trigger will deactivate the object.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 239961432739840
+    m_Localized: "Press \u2018Continue\u2019 in the Menu without releasing the object\u2019s
+      activation."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 242086539776000
+    m_Localized: Poke Object
+    m_Metadata:
+      m_Items: []
+  - m_Id: 242088548847616
+    m_Localized: Poke with the Tip of the Index Finger.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 242095096156160
+    m_Localized: Objects can be poked by using the index finger from a certain direction.
+      Usually, objects can be touched from above.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 244398549192704
+    m_Localized: Left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 244396607229952
+    m_Localized: Front
+    m_Metadata:
+      m_Items: []
+  - m_Id: 244394619129856
+    m_Localized: Above
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

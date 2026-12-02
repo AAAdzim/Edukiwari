@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Indonesian (id)
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-String-Tables-Indonesian (id)
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 2ee2a4341ca11014287c14c32b885000
+  m_SerializeEntries:
+  - m_GUID: 688881540488fe1469a32bc9b879d870
+    m_Address: Tutorial_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5801df05bd7bd904192280f9921249f5
+    m_Address: Settings_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 043b88213272207409a7fea586546a35
+    m_Address: StageManager_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 10a43d44dd65ce940b0b20b550292d8c
+    m_Address: SeatMateInteraction_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bea7a0c79c0cf1d49be29ab9903cf3b4
+    m_Address: Utility_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37e8ab5e4f93a914b92a7bec19aab1db
+    m_Address: ScoreDisplay_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b196cf4363fd47647a2e8ed7a68aa411
+    m_Address: SimulationGuide_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a51916ebde5cf54e90fb1bdfac884c1
+    m_Address: WaterRefill_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c466aac8e5add14cbbf7c50eea63df5
+    m_Address: PlayerStatus_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7a6003d545202b44958915edddc35a5
+    m_Address: DosClass_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b9d839378d4146b42806adcfca6cb6f7
+    m_Address: DontsClass_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8fcc45b930089fb4fa1fd8753a2d9a58
+    m_Address: AccountManager_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80179f2753b7b2c488946896dbde859f
+    m_Address: MainMenuObject_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 517400e7ac7843942aeaa0989f4ccfe9
+    m_Address: ManualBook_id
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-id
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: ee67cefb85414dd42bd6b0a110a01aeb, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 4484cd75680ead040b078038d09aa3b2, type: 2}
+    - {fileID: 11400000, guid: 5490619353eaf42499ea95aeb6bf5352, type: 2}

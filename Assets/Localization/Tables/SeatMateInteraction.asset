@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: SeatMateInteraction
+  m_EditorClassIdentifier: 
+  m_SharedTableData: {fileID: 11400000, guid: 93489d50960ff114b9f14a1c27703cb8, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: ef9420bb03c25b348aab556164f3f942, type: 2}
+  - {fileID: 11400000, guid: 10a43d44dd65ce940b0b20b550292d8c, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: SeatMateInteraction_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 93489d50960ff114b9f14a1c27703cb8, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 59269009408
+    m_Localized: You look elegant today.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 583175327744
+    m_Localized: "It\u2019s nice to share a table with you."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5384567083008
+    m_Localized: "You eat like someone who hasn\u2019t eaten in days."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5409934233600
+    m_Localized: Do you even know what table manners are?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5411876196352
+    m_Localized: "It\u2019s fun talking with you..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5413012852736
+    m_Localized: You make me feel so comfortable.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5421233688576
+    m_Localized: You ALWAYS wear that dress. You must really love it, huh...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5424689795072
+    m_Localized: "You\u2019re eating at a snail\u2019s pace. Just speed up..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5427072159744
+    m_Localized: Your smile shines as bright as the moon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5429462913024
+    m_Localized: "So you\u2019re eating with me... what, no partner of your own?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19442649354240
+    m_Localized: Interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 168900083142656
+    m_Localized: Idling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 168902209654784
+    m_Localized: Eating...
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

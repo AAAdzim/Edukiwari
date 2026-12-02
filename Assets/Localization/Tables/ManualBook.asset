@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: ManualBook
+  m_EditorClassIdentifier: 
+  m_SharedTableData: {fileID: 11400000, guid: be88a99fb5145344db86b422b511d8fd, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: bea7caaa458466147a12e64e5389b36e, type: 2}
+  - {fileID: 11400000, guid: 517400e7ac7843942aeaa0989f4ccfe9, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []

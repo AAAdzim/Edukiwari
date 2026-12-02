@@ -1,0 +1,426 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: ManualBook_id
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: id
+  m_SharedData: {fileID: 11400000, guid: be88a99fb5145344db86b422b511d8fd, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10493448192
+    m_Localized: Kontrol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67762475008
+    m_Localized: Cara Main
+    m_Metadata:
+      m_Items: []
+  - m_Id: 100452880384
+    m_Localized: Manner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1311998562304
+    m_Localized: Interaksi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1467322028032
+    m_Localized: "  1. Tombol A,B,X,Y\n  2. Analog\n  3. Tombol Trigger\n  4. Tombol
+      Select\n  5. Activate\n  6. Poke/Sentuh\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1536314134528
+    m_Localized: Digunakan untuk perpindahan pandangan secara tajam (Snap Turn).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3121035431936
+    m_Localized: 'Tombol Trigger:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3153486761984
+    m_Localized: Tombol ini berada di jari telunjuk. Tombol ini digunakan untuk mengakses
+      User Interface (UI).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3184721743872
+    m_Localized: 'Tombol Select:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6310740709376
+    m_Localized: Tombol ini berada di jari tengah. Tombol ini digunakan untuk memegang
+      dan mengangkat benda.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6324368003072
+    m_Localized: 'Activate:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6335612932096
+    m_Localized: Aktivasi ini diakses dengan menekan tombol trigger (Jari Telunjuk)
+      dan select (Jari Tengah). Tombol ini digunakan untuk mengakses interaksi khusus
+      dari obyek yang dipegang.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8326141530112
+    m_Localized: 'Poke/Sentuh:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8327122997248
+    m_Localized: Digunakan untuk menyentuh objek dengan jari telunjuk. Contoh obyek
+      yang dapat disentuh adalah Bell untuk interaksi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9784400367616
+    m_Localized: "Di game ini, \nanda akan belajar dan mempraktikkan tata cara makan
+      malam yang baik dan benar dalam suasana formal, mulai dari menggunakan alat
+      makan hingga bersikap sopan saat di meja makan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004278366208
+    m_Localized: Cara Bermain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10006627176448
+    m_Localized: 'Pemain akan dihidangkan makanan sesuai alur jamuan makan. Setelah
+      satu hidangan selesai dinikmati, gunakan Napkin yang ada di pangkuan untuk
+      lanjut ke hidangan selanjutnya.
+
+      Beberapa tindakan pemain akan memberikan
+      nilai positif dan negatif. Dapatkan nilai sebanyak banyaknya dengan melakukan
+      semua nilai positif.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12329663418368
+    m_Localized: Sistem Penilaian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12377814028288
+    m_Localized: 'Beberapa tindakan akan memengaruhi skor akhir pemain.
+
+      Tindakan
+      yang sesuai etika (Do''s) akan menambah poin, sedangkan pelanggaran etika (Don''ts)
+      akan mengurangi poin. Poin yang terkumpul akan diakumulasi untuk Hasil Akhir.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12394155036672
+    m_Localized: Mode Permainan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12405135724544
+    m_Localized: "  1.  Mode Simulasi\n  2. Mode Tes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13525140721664
+    m_Localized: Mode Simulasi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13630673604608
+    m_Localized: 'Mode ini memberikan panduan interaktif di setiap langkah untuk
+      membantu pemain mempelajari tata cara makan dalam full course table manner. '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13675875618816
+    m_Localized: Mode Tes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13726773497856
+    m_Localized: "Pemain menjalani full course tanpa panduan. Interaksi pemain akan
+      dinilai berdasarkan Do\u2019s dan Don\u2019ts yang dipicu selama permainan.
+      Hasil akhir akan ditentukan oleh akumulasi nilai selama sesi makan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15304477724672
+    m_Localized: Alur Permainan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17106187145216
+    m_Localized: Definisi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17243198279680
+    m_Localized: Table Manner adalah etiket tata cara jamuan makan di meja makan
+      dengan menggunakan peralatan makan yang benar & sesuai urutan menu yang disajikan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17255374344192
+    m_Localized: Sejarah
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17275200819200
+    m_Localized: 'Diperkirakan diawali di istana Prancis terutama pada pemerintahan
+      Raja Louis XIV yang terkenal sering mengadakan jamuan makan.
+
+      Seiring
+      dengan perkembangan jaman, aturan table manner sudah mengalami perubahan.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18074475778048
+    m_Localized: Etika Jamuan Makan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18145099468800
+    m_Localized: " -Harus datang tepat waktu.\n -Berbusana sesuai dresscode.\n -Duduk
+      sesuai dengan tempat duduk yang telah ditentukan.\n -Berusaha berkomunikasi
+      dengan tamu satu meja.\n -Mengikuti proses acara hingga selesai.\n -Ucapkan
+      terimakasih. "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18162451304448
+    m_Localized: Cocktail Party
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18174937747456
+    m_Localized: Cocktail party adalah sebuah jamuan yang diadakan sebelum makan
+      malam dan biasanya dilaksanakan tidak lebih dari satu jam. Cocktail party berfungsi
+      untuk menunggu tamu VIP dan mengakrabkan diri dengan undangan/tamu lain.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19296318476288
+    m_Localized: Etika Cocktail Party
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19381555122176
+    m_Localized: "  1. Ambil makanan dan minuman yang disediakan.\n  2. Membaur dengan
+      tamu lain.\n  3. Jaga intonasi dalam berbicara.\n  4. Mengikuti rundown acara
+      yang telah ditentukan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19405072584704
+    m_Localized: Etika Menikmati Hidangan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19421677834240
+    m_Localized: "  1. Makan sedikit demi sedikit.\n  2. Jangan berbicara sembari
+      menikmati hidangan.\n  3. Bila membutuhkan sesuatu yang jauh, mintalah tolong
+      pada Waiters untuk mengambilkan.\n  4. Jangan mengajak bicara tamu semeja sewaktu
+      makan.\n  5. Siku tidak diperkenankan di atas meja.\n  "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21290106048512
+    m_Localized: Etika Menikmati Hidangan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21389938872320
+    m_Localized: "  6. Bila tangan kiri tidak digunakan, jangan bersandar di kursi.\n 
+      7. Bila diperlukan, gunakan pisau untuk melepas makanan yang berada di garpu.\n 
+      8. Pergunakan napkin yang telah disediakan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21396511346688
+    m_Localized: Jamuan Makan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21398025490432
+    m_Localized: "  1. Jangan menyandarkan badan sewaktu makan.\n  2. Jangan membersihkan
+      gigi di depan tamu.\n  3. Menutup mulut dengan napkin apabila batuk/bersin.\n 
+      4. Hindari meletakkan tangan di atas meja.\n  5. Jangan memperhatikan orang
+      yang sedang makan.\n  "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23187630149632
+    m_Localized: Jamuan Makan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23245683511296
+    m_Localized: '  6. Jangan memainkan peralatan makan selama menunggu makanan.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23271889522688
+    m_Localized: "  7. Apabila ingin memperbaiki makeup, sebaiknya ke Restroom\n 
+      8. Bila menerima cindera mata, tidak diperkenankan menanyakan harga dan asalnya."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23273365917696
+    m_Localized: Percakapan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23280139718656
+    m_Localized: "  1. Jangan memegang peralatan makan sewaktu bicara.\n  2. Jangan
+      berbicara saat mulut penuh makanan.\n  3. Jangan mengajak bicara sewaktu lawan
+      bicara sedang makan.\n  4. Jangan memotong orang lain yang sedang berbicara."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24622124060672
+    m_Localized: Percakapan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24715506044928
+    m_Localized: "  5. Jangan berbicara yang enyinggung perasaan orang lain.\n  6.
+      Jangan membicarakan kesukaran kita.\n  7. Jangan memuji-muji kebaikan keluarga
+      kita ke orang lain.\n  8. Jangan membicarakan sesuatu yang ingin dilupakan
+      lawan bicara kita."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24824692166656
+    m_Localized: "  1. Posisi badan tegak menghadap ke depan, tidak terlalu bungkuk.\n 
+      2. Atur jarak duduk senyaman mungkin.\n  3. Posisi kaki lurus dan jangan disilangkan
+      atau menumpang satu sama lain.\n  4. Siku jangan diletakkan di atas meja.\n  "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24728458055680
+    m_Localized: Posisi Duduk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26758220173312
+    m_Localized: Posisi duduk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27094783709184
+    m_Localized: Duduk tegak menghadap ke lawan bicara, tidak menunduk, tangan diletakkan
+      diatas pangkuan atau bisa di atas meja tapi dengan siku tidak menyentuh meja.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27099581992960
+    m_Localized: Cara Menggunakan Alat Makan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27101427486720
+    m_Localized: '- Bila alat yang di set up kurang lengkap, minta kepada Waiters.
+
+      -
+      Jangan menggunkan alat makan lain walaupun kursinya kosong.
+
+      - Letakkan
+      alat di piring setelah selesai makan.
+
+      - Bila acara makan selesai, lipatlah
+      napkin anda dan letakkan di  kiri atau di depan.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28270694584320
+    m_Localized: Cara Menggunakan Napkin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28312939614208
+    m_Localized: "  1. Letakkan napkin di atas pangkuan untuk melindungi pakaian
+      dari makanan yang jatuh.\n  2. Bersihkan mulut dengan menggunakan ujung napkin.\n 
+      3. Pastikan telapak tangan tidak mengenai mulut secara langsung."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28340022235136
+    m_Localized: Cara Menggunakan Water Goblet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28349887238144
+    m_Localized: "  1. Pegang goblet dengan jari telunjuk dan jari tengah.\n  2.
+      Minum dengan perlahan dan jangan menimbulkan suara."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29462921302016
+    m_Localized: 'Cara Memakan Roti:
+
+      1. Roti dapat disobek langsung atau dibelah
+      dengan bread & butter knife.
+
+      2. Apabila butter disediakan dalam bentuk
+      portion cup, buka tutup dengan hati-hati .
+
+      3. Oleskan butter ke permukaan
+      roti yang dibelah dengan bread & butter knife sesuai selera.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29530533482496
+    m_Localized: Setelah selesai menikmati hidangan, taruh alat makan diatas piring.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30319486259200
+    m_Localized: Berfungsi sebagai makanan pembuka untuk membangkitkan selera makan.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30358908522496
+    m_Localized: 'Cara Memakan Salad:
+
+      1. Pergunakan alat makan untuk salad.
+      Salad fork dan salad Knife
+
+      2. Potong menjadi bagian lebih kecil sehingga
+      bisa diambil oleh salad fork.
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30377573175296
+    m_Localized: Setelah selesai, posisi salad fork dan salad knife membentuk arah
+      jam 5.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31278295764992
+    m_Localized: 'Cara Memakan Sup:
+
+      1. Gunakan soup spoon untuk mengambil
+      soup dari belakang ke depan.
+
+      2.  jangan ditiup apabila soup terlalu
+      panas.
+
+      3. Jangan menimbulkan suara.
+
+      4. Miringkan mangkuk kedepan
+      apabila mengambil soup yang tersisa sedikit
+
+      5. Bila telah selesai, letakkan
+      soup spoon diatas saucer dibelakang mangkuk.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32096780636160
+    m_Localized: 'Cara Memakan Main Course:
+
+      1. Main course jangan langsung
+      dipotong-potong.
+
+      2. Potong daging dengan ukuran lebih kecil.
+
+      3.
+      Bila ingin menambahkan condiment, jangan dituangkan langsung diatas main course.
+
+      4.
+      Potong daging dari yang sebelah kiri dahulu.
+
+      Setelah selesai, posisikan
+      garpu dan pisau di atas piring sebelah kanan.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33038309609472
+    m_Localized: Berfungsi sebagai makanan penutup dari suatu jamuan makan. Bisa
+      berupa sesuatu yang manis.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33091933786112
+    m_Localized: 'Kegunaan Alat Makan:
+
+      1. Gunakan dessert spoon untuk pudding
+      atau ice cream
+
+      2. Gunakan dessert fork dan dessert knife untuk buah.
+
+      3.
+      Gunakan dessert fork untuk cake/kue.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33104143405056
+    m_Localized: Taruh alat makan di atas piring setelah selesai menikmati.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33988332048384
+    m_Localized: Etika Meninggalkan Tempat Jamuan Makan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34038865022976
+    m_Localized: " 1. Setelah jamuan makan selesai, tunggu beberapa saat saembari
+      menunggu tamu VIP meninggalkan tempat.\n 2. Jika memungkinkan bertemu dengan
+      Tuan rumah, ucapkan terimakasih atas undangan yang diberikan."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

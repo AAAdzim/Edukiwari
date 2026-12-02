@@ -1,0 +1,11 @@
+newmtl bread
+map_Kd bread edit_diffuse.bmp
+bump bread_normal.png
+disp bread_height.png
+Kd 1 1 1
+d 1
+
+newmtl Default-Material
+Kd 1 1 1
+d 1
+

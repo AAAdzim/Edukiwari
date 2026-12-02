@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: MainMenuObject Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: MainMenuObject
+  m_TableCollectionNameGuidString: 6b19db586bf70dd47af67e928916799c
+  m_Entries:
+  - m_Id: 643883683840
+    m_Key: startPlate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 862264315904
+    m_Key: simPlate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 914508566528
+    m_Key: testPlate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7666696278016
+    m_Key: startButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7868702347264
+    m_Key: simDesc0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7871827103744
+    m_Key: simDesc1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8036210266112
+    m_Key: testDesc0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8039846727680
+    m_Key: testDesc1
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5131009956772053035
+  references:
+    version: 2
+    RefIds:
+    - rid: 5131009956772053035
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1758170973571

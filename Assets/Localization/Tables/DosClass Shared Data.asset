@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: DosClass Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: DosClass
+  m_TableCollectionNameGuidString: 75ea9aa1de0470d4aa3ca7be4e671a1e
+  m_Entries:
+  - m_Id: 12863229952
+    m_Key: dos0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 377830592512
+    m_Key: dos1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 399678722048
+    m_Key: dos2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 412832059392
+    m_Key: dos3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 423871467520
+    m_Key: dos4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 480876253184
+    m_Key: dos5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 492729356288
+    m_Key: dos6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 509464629248
+    m_Key: dos7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 521380646912
+    m_Key: dos8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 533024034816
+    m_Key: dos9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546215120896
+    m_Key: dos10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 572018479104
+    m_Key: dos11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 584093880320
+    m_Key: dos12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 595842125824
+    m_Key: dos13
+    m_Metadata:
+      m_Items: []
+  - m_Id: 607279992832
+    m_Key: dos14
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625705570304
+    m_Key: dos15
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5131009956772053024
+  references:
+    version: 2
+    RefIds:
+    - rid: 5131009956772053024
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1758162852912

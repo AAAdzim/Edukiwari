@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: DosClass_id
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: id
+  m_SharedData: {fileID: 11400000, guid: 75ea9aa1de0470d4aa3ca7be4e671a1e, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 12863229952
+    m_Localized: Minum Dilakukan dengan Baik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 377830592512
+    m_Localized: Menggunakan Napkin setelah Makan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 399678722048
+    m_Localized: Oleskan Butter pada Roti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 412832059392
+    m_Localized: Membuat Seatmate Senang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 423871467520
+    m_Localized: Pegang Goblet dengan Jari Telunjuk dan Jari Tengah
+    m_Metadata:
+      m_Items: []
+  - m_Id: 480876253184
+    m_Localized: Gerakan Menyendok Benar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 492729356288
+    m_Localized: Posisi Peralatan Benar selesai Bread & Butter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 509464629248
+    m_Localized: 'Posisi Peralatan Benar selesai Appetizer Course '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 521380646912
+    m_Localized: 'Posisi Peralatan Benar selesai Soup Course '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 533024034816
+    m_Localized: 'Posisi Peralatan Benar selesai Main Course '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 546215120896
+    m_Localized: Posisi Peralatan Benar selesai Dessert Course
+    m_Metadata:
+      m_Items: []
+  - m_Id: 572018479104
+    m_Localized: Menggunakan Alat Makan yang Benar (Bread & Butter)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 584093880320
+    m_Localized: Menggunakan Alat Makan yang Benar (Appetizer Course)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 595842125824
+    m_Localized: Menggunakan Alat Makan yang Benar (Soup Course)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 607279992832
+    m_Localized: Menggunakan Alat Makan yang Benar (Main Course)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 625705570304
+    m_Localized: Menggunakan Alat Makan yang Benar (Dessert Course)
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

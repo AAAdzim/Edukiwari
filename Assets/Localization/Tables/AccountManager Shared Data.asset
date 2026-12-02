@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: AccountManager Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: AccountManager
+  m_TableCollectionNameGuidString: e74ef442df0ec09469c66ea90427e580
+  m_Entries:
+  - m_Id: 25341284352
+    m_Key: login
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1223809126400
+    m_Key: create
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1544836960256
+    m_Key: accountConfirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800496566272
+    m_Key: createText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2294367473664
+    m_Key: createButton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3428037513216
+    m_Key: back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5754458558464
+    m_Key: warningString0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5756689928192
+    m_Key: warningString1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5758707388416
+    m_Key: warningString2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5760619991040
+    m_Key: warningString3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5762431930368
+    m_Key: warningString4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12781197021184
+    m_Key: logout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13750928494592
+    m_Key: testResult
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13787876118528
+    m_Key: simResult
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5131009956772053030
+  references:
+    version: 2
+    RefIds:
+    - rid: 5131009956772053030
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1758167018135

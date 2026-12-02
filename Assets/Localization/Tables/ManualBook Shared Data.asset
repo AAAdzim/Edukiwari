@@ -1,0 +1,312 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: ManualBook Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: ManualBook
+  m_TableCollectionNameGuidString: be88a99fb5145344db86b422b511d8fd
+  m_Entries:
+  - m_Id: 10493448192
+    m_Key: controlTab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67762475008
+    m_Key: gameplayTab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 100452880384
+    m_Key: mannerTab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1311998562304
+    m_Key: controlContent0_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1467322028032
+    m_Key: controlContent0_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1536314134528
+    m_Key: controlContent1_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3121035431936
+    m_Key: controlContent1_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3153486761984
+    m_Key: controlContent1_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3184721743872
+    m_Key: controlContent2_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6310740709376
+    m_Key: controlContent2_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6324368003072
+    m_Key: controlContent2_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6335612932096
+    m_Key: controlContent2_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8326141530112
+    m_Key: controlContent3_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8327122997248
+    m_Key: controlContent3_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9784400367616
+    m_Key: gameplayContent0_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004278366208
+    m_Key: gameplayContent0_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10006627176448
+    m_Key: gameplayContent0_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12329663418368
+    m_Key: gameplayContent1_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12377814028288
+    m_Key: gameplayContent1_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12394155036672
+    m_Key: gameplayContent1_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12405135724544
+    m_Key: gameplayContent1_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13525140721664
+    m_Key: gameplayContent2_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13630673604608
+    m_Key: gameplayContent2_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13675875618816
+    m_Key: gameplayContent2_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13726773497856
+    m_Key: gameplayContent2_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15304477724672
+    m_Key: gameplayContent3_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17106187145216
+    m_Key: mannerContent0_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17243198279680
+    m_Key: mannerContent0_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17255374344192
+    m_Key: mannerContent0_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17275200819200
+    m_Key: mannerContent0_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18074475778048
+    m_Key: mannerContent1_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18145099468800
+    m_Key: mannerContent1_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18162451304448
+    m_Key: mannerContent1_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18174937747456
+    m_Key: mannerContent1_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19296318476288
+    m_Key: mannerContent2_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19381555122176
+    m_Key: mannerContent2_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19405072584704
+    m_Key: mannerContent2_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19421677834240
+    m_Key: mannerContent2_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21290106048512
+    m_Key: mannerContent3_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21389938872320
+    m_Key: mannerContent3_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21396511346688
+    m_Key: mannerContent3_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21398025490432
+    m_Key: mannerContent3_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23187630149632
+    m_Key: mannerContent4_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23245683511296
+    m_Key: mannerContent4_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23271889522688
+    m_Key: mannerContent4_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23273365917696
+    m_Key: mannerContent4_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23280139718656
+    m_Key: mannerContent4_4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24622124060672
+    m_Key: mannerContent5_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24715506044928
+    m_Key: mannerContent5_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24728458055680
+    m_Key: mannerContent5_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24824692166656
+    m_Key: mannerContent5_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26758220173312
+    m_Key: mannerContent6_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27094783709184
+    m_Key: mannerContent6_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27099581992960
+    m_Key: mannerContent6_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27101427486720
+    m_Key: mannerContent6_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28270694584320
+    m_Key: mannerContent7_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28312939614208
+    m_Key: mannerContent7_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28340022235136
+    m_Key: mannerContent7_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 28349887238144
+    m_Key: mannerContent7_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29462921302016
+    m_Key: mannerContent8_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29530533482496
+    m_Key: mannerContent8_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30319486259200
+    m_Key: mannerContent9_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30358908522496
+    m_Key: mannerContent9_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30377573175296
+    m_Key: mannerContent9_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31278295764992
+    m_Key: mannerContent10_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32096780636160
+    m_Key: mannerContent11_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33038309609472
+    m_Key: mannerContent12_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33091933786112
+    m_Key: mannerContent12_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33104143405056
+    m_Key: mannerContent12_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33988332048384
+    m_Key: mannerContent13_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34038865022976
+    m_Key: mannerContent13_1
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5131009956772053036
+  references:
+    version: 2
+    RefIds:
+    - rid: 5131009956772053036
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1758173648167
