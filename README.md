@@ -42,7 +42,7 @@ Download the playable APK for Meta Quest 2:
 
 [![Download APK](https://img.shields.io/badge/Download-Edukiwari%20APK-blue?logo=android)](https://github.com/AAAdzim/Edukiwari/releases/download/v1.0.0/Edukiwari.VR.Table.Manner_v1.0.0.apk)
 
-Alternatively, visit the [GitHub Releases](LINK_RELEASE_PAGE) page.
+Alternatively, visit the [GitHub Releases](https://github.com/AAAdzim/Edukiwari/releases) page.
 
 ## 4. Platform Minimum Requirements
 - **Device:** Meta Quest 2 or newer
@@ -83,3 +83,18 @@ Edukiwari VR Table Manner is distributed as a standalone APK for Meta Quest 2. T
 - USB debugging must be authorized when prompted.
 - The application is provided as a locally installable and is not distributed through the Meta Horizon Store.
 
+## 6. Contributors
+- **Supervisor:** Aditia Gustiana Gunawan
+- **Game developer:** Muhammad ’Adzim Al Islami
+- **3D Artist:** Reyhan Aditya Dwi Ananda
+
+## 7. License
+This project incorporates audio assets obtained from Pixabay.
+
+The audio assets are integrated into the Edukiwari VR Table Manner
+application as background music and sound effects.
+
+All audio assets are subject to the Pixabay Content License.
+
+Source: https://pixabay.com/
+License: https://pixabay.com/service/license-summary/
