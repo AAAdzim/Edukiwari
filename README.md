@@ -38,7 +38,11 @@ The application is developed using the following technologies:
 | VR Interaction | Unity XR Interaction Toolkit |
 
 ## 3. Download Game
-**Application Build:** 
+Download the playable APK for Meta Quest 2:
+
+[![Download APK](https://img.shields.io/badge/Download-Edukiwari%20APK-blue?logo=android)](https://github.com/AAAdzim/Edukiwari/releases/download/v1.0.0/Edukiwari.VR.Table.Manner_v1.0.0.apk)
+
+Alternatively, visit the [GitHub Releases](LINK_RELEASE_PAGE) page.
 
 ## 4. Platform Minimum Requirements
 - **Device:** Meta Quest 2 or newer
@@ -50,7 +54,6 @@ The application is developed using the following technologies:
 ## 5. Installation Guide
 
 ## Installation Guide
-
 Edukiwari VR Table Manner is distributed as a standalone APK for Meta Quest 2. The application can be installed locally using SideQuest Desktop without requiring publication on the Meta Horizon Store.
 
 ### Prerequisites
@@ -66,17 +69,17 @@ Edukiwari VR Table Manner is distributed as a standalone APK for Meta Quest 2. T
 3. Install the APK
    - Open SideQuest Desktop.
    - Select **Install APK from Folder**.
-   - Locate and select the `Edukiwari.apk` file.
+   - Locate and select the `Edukiwari VR Table Manner_v1.0.0.apk` file.
    - Wait until the installation process is complete and the **All Tasks Complete** notification appears.
 4. Launch the Application
    - Put on your Meta Quest 2 headset.
    - Open the App Library.
    - Select the application category.
    - Choose Unknown Sources.
-   - Find and launch Edukiwari VR Table Manner.
+   - Find and launch Edukiwari VR Table Manner game.
 
 ### Important Notes
 - Developer Mode must be enabled on the Meta Quest 2.
 - USB debugging must be authorized when prompted.
-- The application is provided as a locally installable research artifact and is not distributed through the Meta Horizon Store.
+- The application is provided as a locally installable and is not distributed through the Meta Horizon Store.
 
