@@ -3,7 +3,13 @@
 [![Platform](https://img.shields.io/badge/Platform-Meta%20Quest%202-blue)](https://www.meta.com/quest/)
 [![Engine](https://img.shields.io/badge/Engine-Unity-black)](https://unity.com/)
 
-![Logo](https://img.shields.io/badge/Engine-Unity-black)
+<p align="center">
+  <img
+    src="Assets/Images/Sprites/Base%20Logo%20Edukiwari@2x.png"
+    width="200"
+    alt="Edukiwari Logo"
+  />
+</p>
 
 
 
