@@ -52,8 +52,6 @@ Alternatively, visit the [GitHub Releases](https://github.com/AAAdzim/Edukiwari/
 - **Play Area:** A minimum recommended play area of 1.5 × 1.5 meters, with active supervision
 
 ## 5. Installation Guide
-
-## Installation Guide
 Edukiwari VR Table Manner is distributed as a standalone APK for Meta Quest 2. The application can be installed locally using SideQuest Desktop without requiring publication on the Meta Horizon Store.
 
 ### Prerequisites
@@ -88,11 +86,11 @@ Edukiwari VR Table Manner is distributed as a standalone APK for Meta Quest 2. T
 - **Game developer:** Muhammad ’Adzim Al Islami
 - **3D Artist:** Reyhan Aditya Dwi Ananda
 
-## 7. License
+## 7. Credits
 This project incorporates audio assets obtained from Pixabay.
 
 The audio assets are integrated into the Edukiwari VR Table Manner
-application as background music and sound effects.
+application as background music and sound effects. List of 
 
 All audio assets are subject to the Pixabay Content License.
 
