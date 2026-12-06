@@ -89,10 +89,9 @@ Edukiwari VR Table Manner is distributed as a standalone APK for Meta Quest 2. T
 ## 7. Credits
 This project incorporates audio assets obtained from Pixabay.
 
-The audio assets are integrated into the Edukiwari VR Table Manner
-application as background music and sound effects. List of 
+The audio assets are integrated into the Edukiwari VR Table Manner application as background music and sound effects. The complete list of audio assets and their corresponding source links can be found in `Assets/Audio/audio_assets.md`.
 
 All audio assets are subject to the Pixabay Content License.
 
-Source: https://pixabay.com/
-License: https://pixabay.com/service/license-summary/
+Source: [Pixabay](https://pixabay.com/)  
+License: [Pixabay Content License](https://pixabay.com/service/license-summary/)
